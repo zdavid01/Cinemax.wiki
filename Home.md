@@ -1,1 +1,1 @@
-Welcome to the Cinemax wiki!
+[Prvi izveštaj](https://github.com/zdavid01/Cinemax/wiki/Prvi-izve%C5%A1taj)
