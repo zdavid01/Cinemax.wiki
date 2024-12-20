@@ -2,14 +2,22 @@
 
 ### Živković David, 1027/2024 
 Urađeno ove nedelje:
-* Implementiran inicijalna verzija Payment mikroservisa
-** Implementiran API koji pravi uplatnicu
-** Implementiran DDD za pravljenje uplatnica
-** Dodata inicijalna verzija slanja mejlova
-** Dodat dodat docker
-* Zapocet rad na Review mikroservisu 
+<ul> 
 
-* Implementiran docker koji pokreće mikroservis zajedno sa bazom
+<li> Implementiran inicijalna verzija Payment mikroservisa </li>
+
+<ul> 
+<li> Implementiran API koji pravi uplatnicu </li>
+<li> Implementiran DDD za pravljenje uplatnica </li>
+<li> Dodata inicijalna verzija slanja mejlova </li>
+<li> Dodat docker koji pokrece mikroservis zajedno sa bazom </li> 
+</ul>
+
+
+<li> Zapocet rad na Review mikroservisu </li>
+
+</ul>
+
 ### Trtica Dušan, 1041/2023 
 
 ### Jevtić Stefan, 1043/2024 
